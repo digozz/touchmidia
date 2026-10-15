@@ -5,7 +5,18 @@
   --color-brand-black: #0A0A0A;
   --color-brand-white: #FFFFFF;
 
-  /* Volt accent — replaces purple */
+  /* Light-mode monocromático (foco locação de totem) */
+  --color-paper:   #FFFFFF;   /* ground principal (nunca preto) */
+  --color-paper-2: #FAFAF9;   /* leve viés quente — "escolhido" */
+  --color-paper-3: #F4F5F7;   /* cards/separadores */
+  --color-ink:     #0A0A0A;   /* texto principal (= brand-black) */
+  --color-ink-2:   #3F4651;   /* texto secundário */
+  --color-ink-3:   #6B7280;   /* texto muted */
+  --color-ink-4:   #9CA3AF;   /* placeholder/overlay */
+  --color-rule:    #E5E7EB;   /* linhas finas */
+  --color-rule-2:  #F0F1F3;   /* linhas sutis (dashed) */
+
+  /* Volt — mantido como DISPONÍVEL (seções dark/jogos) mas não é accent primária */
   --color-volt:     #C6FF3D;
   --color-volt-400: #d4f56a;
   --color-volt-500: #C6FF3D;
@@ -15,9 +26,9 @@
   --color-volt-900: #2a3800;
   --color-volt-950: #141c00;
 
-  /* Surface tones for dark mode cards / sections */
-  --color-surface:   #111111;
-  --color-surface-2: #0f0f0f;
+  /* Surface tones — hoje redefinidos pra light; onde ainda tiver uso dark fica */
+  --color-surface:   #FAFAF9;
+  --color-surface-2: #F4F5F7;
 
   /* Legacy purple kept for any remaining references */
   --color-brand-purple: #7C3AED;
@@ -76,15 +87,17 @@
   }
 
   body {
-    background-color: var(--color-brand-black);
-    color: #ffffff;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
     font-family: var(--font-sans);
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
+    color: var(--color-ink);
   }
 
   button {
@@ -92,7 +105,7 @@
   }
 
   ::selection {
-    background-color: var(--color-volt);
-    color: #000000;
+    background-color: var(--color-ink);
+    color: var(--color-paper);
   }
 }

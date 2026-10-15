@@ -4,13 +4,19 @@ import { cn } from "@/lib/utils";
 
 type Props = {
   className?: string;
-  variant?: "light" | "dark"; // kept for backward compat, ignored in dark mode
+  /** "light" = fundo claro, logo preta (padrão). "dark" = fundo escuro, logo branca. */
+  variant?: "light" | "dark";
   height?: number;
 };
 
-export function Logo({ className, height = 32 }: Props) {
+export function Logo({ className, variant = "light", height = 32 }: Props) {
   // Icon aspect ratio: 330 × 255
   const iconW = Math.round(height * (330 / 255));
+
+  const isDark = variant === "dark";
+  const iconSrc = isDark ? "/logo-mark-white.png" : "/logo-mark-dark.png";
+  const nameClass = isDark ? "text-white" : "text-ink";
+  const subClass = isDark ? "text-white/50" : "text-ink/40";
 
   return (
     <Link
@@ -19,7 +25,7 @@ export function Logo({ className, height = 32 }: Props) {
       className={cn("inline-flex items-center gap-2.5", className)}
     >
       <Image
-        src="/logo-mark-white.png"
+        src={iconSrc}
         alt=""
         width={iconW}
         height={height}
@@ -28,13 +34,13 @@ export function Logo({ className, height = 32 }: Props) {
       />
       <span className="flex items-baseline gap-1.5 leading-none">
         <span
-          className="font-display font-semibold text-white"
+          className={cn("font-display font-semibold", nameClass)}
           style={{ fontSize: height * 0.5, letterSpacing: "0.06em" }}
         >
           TOUCH
         </span>
         <span
-          className="font-display font-normal text-white/50"
+          className={cn("font-display font-normal", subClass)}
           style={{ fontSize: height * 0.4, letterSpacing: "0.3em" }}
         >
           MÍDIA
