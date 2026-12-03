@@ -7,17 +7,14 @@ const sections = [
   {
     title: "Locação",
     links: [
-      { label: "Como funciona", href: "/como-funciona" },
+      { label: "Como funciona", href: "/#como-funciona" },
       { label: "Pedir orçamento", href: "https://wa.me/5585989761076" },
       { label: `E-mail: ${CONTACT_EMAIL}`, href: `mailto:${CONTACT_EMAIL}` },
     ],
   },
   {
     title: "Diferencial",
-    links: [
-      { label: "Catálogo de jogos", href: "/jogos" },
-      { label: "Ver todos", href: "/jogos" },
-    ],
+    links: [{ label: "Catálogo de jogos", href: "/#jogos" }],
   },
   {
     title: "Legal",

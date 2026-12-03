@@ -1,17 +1,17 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
-// Serve o HTML bundle standalone diretamente na raiz "/", sem passar pelo
-// layout.tsx (route.ts tem precedência sobre page.tsx nesta mesma rota).
-// O arquivo está em public/home-bundle.html — colocamos no public pra
-// ficar junto do pipeline do Next, mas servimos via route handler pra
-// evitar o redirect/duplicação se acessado direto como /home-bundle.html.
+// Serve a home estática (HTML puro, sem JavaScript de renderização) direto
+// na raiz "/", sem passar pelo layout.tsx (route.ts tem precedência sobre
+// page.tsx nesta mesma rota). O arquivo fica em public/home.html e as
+// imagens/fontes em public/home/. O acesso direto a /home.html redireciona
+// para "/" (ver next.config.ts).
 
 export const dynamic = "force-static";
 export const revalidate = false;
 
 export async function GET() {
-  const file = path.join(process.cwd(), "public", "home-bundle.html");
+  const file = path.join(process.cwd(), "public", "home.html");
   const html = await fs.readFile(file, "utf-8");
   return new Response(html, {
     headers: {

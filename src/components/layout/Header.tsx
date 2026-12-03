@@ -6,8 +6,8 @@ import { WHATSAPP_MESSAGES } from "@/lib/contact";
 
 const navItems = [
   { label: "Totem", href: "/#totem" },
-  { label: "Como Funciona", href: "/como-funciona" },
-  { label: "Jogos", href: "/jogos" },
+  { label: "Como Funciona", href: "/#como-funciona" },
+  { label: "Jogos", href: "/#jogos" },
 ];
 
 export function Header() {
