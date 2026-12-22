@@ -15,19 +15,19 @@ export default function PrivacyPage() {
   return (
     <>
       <Header />
-      <main className="flex-1 bg-surface-2 py-16 md:py-24">
+      <main className="flex-1 bg-paper py-16 md:py-24">
         <Container className="max-w-3xl">
-          <p className="font-medium uppercase tracking-[0.2em] text-volt text-xs">
+          <p className="font-medium uppercase tracking-[0.2em] text-ink-3 text-xs">
             Legal
           </p>
-          <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-ink sm:text-5xl">
             Política de Privacidade
           </h1>
-          <p className="mt-4 text-sm text-white/50">
-            Última atualização: maio de 2026
+          <p className="mt-4 text-sm text-ink-3">
+            Última atualização: dezembro de 2026
           </p>
 
-          <div className="prose prose-neutral mt-12 max-w-none space-y-8 text-base leading-relaxed text-white/75">
+          <div className="prose prose-neutral mt-12 max-w-none space-y-8 text-base leading-relaxed text-ink-2">
             <p>
               Esta Política de Privacidade descreve como a <strong>TOUCH MIDIA</strong>{" "}
               (CNPJ 42.662.663/0001-11), aqui denominada &quot;TOUCH MIDIA&quot; ou
@@ -41,9 +41,10 @@ export default function PrivacyPage() {
               <p>Coletamos dados pessoais nas seguintes situações:</p>
               <ul>
                 <li>
-                  <strong>Navegação no site:</strong> dados de navegação anônimos
-                  via Google Analytics (GA4) e Meta Pixel para fins de medição de
-                  audiência e otimização.
+                  <strong>Navegação no site:</strong> a tag do Google Ads coleta dados
+                  como páginas visitadas, tipo de dispositivo, endereço IP e
+                  identificadores de cookies, para medir o resultado dos nossos
+                  anúncios.
                 </li>
                 <li>
                   <strong>Contato direto:</strong> nome, email, telefone e
@@ -66,7 +67,7 @@ export default function PrivacyPage() {
                 </li>
                 <li>Cumprir obrigações legais e contratuais.</li>
                 <li>Prevenir fraudes e proteger nossos sistemas.</li>
-                <li>Melhorar a experiência do site (analytics).</li>
+                <li>Medir e melhorar o resultado dos nossos anúncios.</li>
               </ul>
             </Section>
 
@@ -85,11 +86,8 @@ export default function PrivacyPage() {
               </p>
               <ul>
                 <li>
-                  <strong>Google (GA4):</strong> análise de tráfego (anonimizado).
-                </li>
-                <li>
-                  <strong>Meta Platforms (Pixel):</strong> medição de campanhas de
-                  marketing.
+                  <strong>Google (Google Ads):</strong> medição dos resultados de
+                  anúncios.
                 </li>
                 <li>
                   <strong>Hostinger:</strong> infraestrutura de hospedagem (VPS).
@@ -99,9 +97,9 @@ export default function PrivacyPage() {
 
             <Section title="5. Cookies e tecnologias similares">
               <p>
-                Utilizamos cookies funcionais e de medição. Você pode desabilitar
-                cookies nas configurações do seu navegador, mas algumas
-                funcionalidades podem ser prejudicadas.
+                Utilizamos cookies de medição e publicidade do Google Ads. Você
+                pode bloquear ou apagar cookies nas configurações do seu
+                navegador; o site continua funcionando normalmente.
               </p>
             </Section>
 
@@ -130,7 +128,7 @@ export default function PrivacyPage() {
                 Para exercer qualquer direito, envie um email para{" "}
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-medium text-volt hover:underline"
+                  className="font-medium text-ink underline underline-offset-4 hover:text-ink-2"
                 >
                   {CONTACT_EMAIL}
                 </a>
@@ -161,19 +159,13 @@ export default function PrivacyPage() {
                 Dúvidas sobre privacidade ou exercício de direitos:{" "}
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-medium text-volt hover:underline"
+                  className="font-medium text-ink underline underline-offset-4 hover:text-ink-2"
                 >
                   {CONTACT_EMAIL}
                 </a>
                 .
               </p>
             </Section>
-
-            <p className="mt-12 rounded-xl bg-volt/\[0\.06\] p-6 text-sm text-white/70">
-              <strong>Observação:</strong> esta é uma versão genérica em conformidade
-              com a LGPD, sem revisão jurídica específica para o negócio.
-              Recomenda-se revisão por advogado antes de uso comercial pleno.
-            </p>
           </div>
         </Container>
       </main>
@@ -191,7 +183,7 @@ function Section({
 }) {
   return (
     <div>
-      <h2 className="font-display text-2xl font-bold tracking-tight text-white">
+      <h2 className="font-display text-2xl font-bold tracking-tight text-ink">
         {title}
       </h2>
       <div className="mt-3 space-y-3">{children}</div>

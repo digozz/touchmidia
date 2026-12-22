@@ -7,21 +7,21 @@ export default function NotFound() {
   return (
     <>
       <Header />
-      <main className="flex flex-1 items-center bg-surface-2">
+      <main className="flex flex-1 items-center bg-paper">
         <Container className="py-20 text-center">
-          <p className="font-display text-[10rem] font-bold leading-none tracking-tight text-volt/40 sm:text-[14rem]">
+          <p className="font-display text-[10rem] font-bold leading-none tracking-tight text-ink sm:text-[14rem]">
             404
           </p>
-          <h1 className="mt-4 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          <h1 className="mt-4 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
             Página não encontrada.
           </h1>
-          <p className="mt-4 text-lg text-white/60">
+          <p className="mt-4 text-lg text-ink-2">
             O endereço que você acessou não existe mais.
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/"
-              className="inline-flex h-12 items-center gap-2 rounded-full bg-volt px-6 text-base font-medium text-brand-black transition-colors hover:bg-volt-600"
+              className="inline-flex h-12 items-center gap-2 rounded-full bg-ink px-6 text-base font-medium text-paper transition-colors hover:bg-ink-2"
             >
               Voltar para a home
             </Link>

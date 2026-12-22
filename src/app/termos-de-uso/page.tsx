@@ -14,19 +14,19 @@ export default function TermsPage() {
   return (
     <>
       <Header />
-      <main className="flex-1 bg-surface-2 py-16 md:py-24">
+      <main className="flex-1 bg-paper py-16 md:py-24">
         <Container className="max-w-3xl">
-          <p className="font-medium uppercase tracking-[0.2em] text-volt text-xs">
+          <p className="font-medium uppercase tracking-[0.2em] text-ink-3 text-xs">
             Legal
           </p>
-          <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-ink sm:text-5xl">
             Termos de Uso
           </h1>
-          <p className="mt-4 text-sm text-white/50">
-            Última atualização: maio de 2026
+          <p className="mt-4 text-sm text-ink-3">
+            Última atualização: dezembro de 2026
           </p>
 
-          <div className="mt-12 space-y-8 text-base leading-relaxed text-white/75">
+          <div className="mt-12 space-y-8 text-base leading-relaxed text-ink-2">
             <p>
               Estes Termos de Uso (&quot;Termos&quot;) regulam o uso do site{" "}
               <strong>touchmidia.com</strong>, mantido pela TOUCH MIDIA, CNPJ
@@ -39,7 +39,7 @@ export default function TermsPage() {
                 O uso do site implica a aceitação integral destes Termos e da{" "}
                 <a
                   href="/politica-de-privacidade"
-                  className="font-medium text-volt hover:underline"
+                  className="font-medium text-ink underline underline-offset-4 hover:text-ink-2"
                 >
                   Política de Privacidade
                 </a>
@@ -55,9 +55,9 @@ export default function TermsPage() {
                 confirmados em proposta comercial após contato direto.
               </p>
               <p>
-                Mockups e prêmios fictícios usados no site (incluindo na demo
-                interativa da roleta) são apenas demonstrativos e não
-                representam compromisso de produto ou prêmio real.
+                Mockups, telas de exemplo e prêmios mostrados no site são apenas
+                demonstrativos e não representam compromisso de produto ou
+                prêmio real.
               </p>
             </Section>
 
@@ -93,8 +93,8 @@ export default function TermsPage() {
 
             <Section title="5. Links externos">
               <p>
-                O site pode conter links para serviços de terceiros (WhatsApp,
-                Google Analytics, Meta). A TOUCH MIDIA não se responsabiliza
+                O site pode conter links para serviços de terceiros, como
+                o WhatsApp. A TOUCH MIDIA não se responsabiliza
                 pelo conteúdo, políticas ou disponibilidade desses serviços.
               </p>
             </Section>
@@ -131,19 +131,13 @@ export default function TermsPage() {
                 Dúvidas sobre estes Termos:{" "}
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-medium text-volt hover:underline"
+                  className="font-medium text-ink underline underline-offset-4 hover:text-ink-2"
                 >
                   {CONTACT_EMAIL}
                 </a>
                 .
               </p>
             </Section>
-
-            <p className="mt-12 rounded-xl bg-volt/\[0\.06\] p-6 text-sm text-white/70">
-              <strong>Observação:</strong> esta é uma versão genérica sem revisão
-              jurídica específica para o negócio. Recomenda-se revisão por
-              advogado antes de uso comercial pleno.
-            </p>
           </div>
         </Container>
       </main>
@@ -161,7 +155,7 @@ function Section({
 }) {
   return (
     <div>
-      <h2 className="font-display text-2xl font-bold tracking-tight text-white">
+      <h2 className="font-display text-2xl font-bold tracking-tight text-ink">
         {title}
       </h2>
       <div className="mt-3 space-y-3">{children}</div>
