@@ -2,6 +2,20 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // Serve as imagens direto, sem o otimizador do Next (/_next/image): o site
+  // só o usava no logo, e ele já teve falhas de segurança graves.
+  images: { unoptimized: true },
+  // Depois da primeira visita, o navegador só acessa o site por HTTPS.
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "Strict-Transport-Security", value: "max-age=31536000" },
+        ],
+      },
+    ];
+  },
   // O site agora é só a home (+ páginas legais). Endereços antigos que o
   // Google já indexou vão para a home em vez de dar 404.
   async redirects() {
