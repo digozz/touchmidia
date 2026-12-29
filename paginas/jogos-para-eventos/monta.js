@@ -3,15 +3,32 @@
 const PORTFOLIO = [
   ["roleta", "solara", "Roleta de brindes", "O visitante toca, a roda gira e o brinde sai na hora. Partida curta, boa para estande com fila.", "Brindes, fatias, cores, textos e chance de cada item."],
   ["penalti", "arena", "Pênalti", "Escolha o canto, chute e tente vencer o goleiro.", "Uniforme, placas do estádio, bola e número de cobranças."],
+  ["garra", "nuvie", "Pega urso", "A garra desce, agarra a pelúcia e leva até a saída.", "Pelúcias ou produtos dentro da máquina, cabine e número de tentativas."],
   ["memoria", "grao", "Jogo da memória", "Seus produtos viram as cartas, e o visitante olha para cada um deles até achar o par.", "Fotos das cartas, verso, quantidade de pares e tempo."],
+  ["toupeira", "verdejo", "Bate-toupeira", "Ela aparece, você acerta. Rápido, engraçado e bom para plateia.", "Personagem, capacete, martelo, cenário e velocidade."],
+  ["plinko", "kombo", "Plinko", "A bola desce batendo nos pinos e termina em um dos brindes.", "Brindes de cada casa, painel, bola e chance de cada item."],
   ["corrida", "ligeiro", "Corrida", "Desvie, colete brindes e passe pelos portais da marca.", "Veículo, cenário, itens coletados e portais."],
-  ["chuva", "popfruta", "Chuva de brindes", "Pegue o que cai do céu antes que o tempo acabe.", "Produtos que caem, sacola, cenário e pontuação."],
-  ["quiz", "nuvie", "Quiz", "Perguntas curtas, com tempo e pontos. Bom para apresentar um produto ou reforçar o conteúdo de um congresso.", "Perguntas, respostas, imagens, tempo e resultado final."],
+  ["frutas", "popfruta", "Corta-frutas", "Deslize o dedo e corte tudo o que voar na tela.", "Itens cortados, fundo, efeitos e tempo de partida."],
   ["quebra", "mare", "Quebra-cabeça", "Peça por peça, a imagem da campanha aparece na tela.", "Imagem, número de peças e tempo."],
+  ["quiz", "nuvie", "Quiz", "Perguntas curtas, com tempo e pontos. Bom para apresentar um produto ou reforçar o conteúdo de um congresso.", "Perguntas, respostas, imagens, tempo e resultado final."],
+  ["basquete", "solara", "Cesta de basquete", "Mire, arremesse e emende uma cesta na outra.", "Tabela, bola, quadra, tempo e pontuação."],
+  ["trinca", "arena", "Trinca de brindes", "Puxe a alavanca, os três rolos giram e três brindes iguais valem o prêmio.", "Brindes dos rolos, máquina, letreiro e chance de cada item."],
+  ["flappy", "verdejo", "Voo com obstáculos", "Cada toque faz o mascote subir. Passe pelos obstáculos e bata o recorde.", "Mascote, obstáculos, cenário e dificuldade."],
+  ["raspadinha", "nuvie", "Raspadinha", "Raspe a tela com o dedo e descubra se saíram três iguais.", "Cartela, brindes, textura de raspar e chance de cada item."],
+  ["hoquei", "kombo", "Hóquei de mesa", "Dois visitantes, um de cada lado da tela, disputando o mesmo disco.", "Mesa, disco, rebatedores e placar para vencer."],
+  ["boliche", "arena", "Boliche", "Deslize para lançar a bola e derrube os dez pinos.", "Pista, pinos, bola, letreiro e número de rodadas."],
+  ["chuva", "popfruta", "Chuva de brindes", "Pegue o que cai do céu antes que o tempo acabe.", "Produtos que caem, sacola, cenário e pontuação."],
+  ["erros", "mare", "Jogo dos 7 erros", "Duas imagens quase iguais e sete diferenças para encontrar.", "Imagem da campanha, diferenças e tempo."],
+  ["caixas", "solara", "Caixa surpresa", "Várias caixas, um brinde em cada uma. O visitante escolhe e abre.", "Quantidade de caixas, brindes, embalagem e cenário."],
+  ["labirinto", "ligeiro", "Labirinto", "Leve a bola até a saída sem se perder no caminho.", "Desenho do labirinto, bola, fases e tempo."],
+  ["combina", "popfruta", "Combina 3", "Troque as peças de lugar e junte três iguais para fazer combos.", "Peças com os seus produtos, tabuleiro, tempo e pontos."],
   ["reflexo", "kombo", "Toque rápido", "Acerte a luz antes que ela apague. Partidas curtas, ótimas para ranking.", "Ícones, velocidade, duração e ranking."],
+  ["baloes", "mare", "Estoura balões", "Mire o dardo e estoure o maior número de balões.", "Cores, barraca, pontos por balão e número de dardos."],
+  ["torre", "grao", "Torre de caixas", "Solte cada caixa no momento certo e veja até onde a pilha aguenta.", "Caixas com a sua embalagem, cenário e altura para ganhar."],
   ["palavras", "verdejo", "Caça-palavras", "As palavras escondidas são as da sua campanha.", "Palavras, tamanho da grade e tempo."],
 ];
-const VITRINE = [["solara", "roleta", "memoria", "penalti"], ["popfruta", "chuva", "quiz", "quebra"], ["nuvie", "memoria", "palavras", "roleta"], ["verdejo", "corrida", "chuva", "quiz"]];
+// Só combinações que já existem no portfólio: cada marca reaproveita a arte dos próprios jogos.
+const VITRINE = [["solara", "roleta", "caixas", "basquete"], ["popfruta", "frutas", "chuva", "combina"], ["nuvie", "garra", "quiz", "raspadinha"], ["verdejo", "toupeira", "flappy", "palavras"]];
 const UF = { RR: [2, 1, "Roraima"], AP: [4, 1, "Amapá"], AM: [2, 2, "Amazonas"], PA: [3, 2, "Pará"], MA: [4, 2, "Maranhão"], CE: [5, 2, "Ceará"], RN: [6, 2, "Rio Grande do Norte"], AC: [1, 3, "Acre"], RO: [2, 3, "Rondônia"], TO: [3, 3, "Tocantins"], PI: [4, 3, "Piauí"], PE: [5, 3, "Pernambuco"], PB: [6, 3, "Paraíba"], MT: [2, 4, "Mato Grosso"], GO: [3, 4, "Goiás"], BA: [4, 4, "Bahia"], SE: [5, 4, "Sergipe"], AL: [6, 4, "Alagoas"], MS: [2, 5, "Mato Grosso do Sul"], DF: [3, 5, "Distrito Federal"], MG: [4, 5, "Minas Gerais"], ES: [5, 5, "Espírito Santo"], SP: [3, 6, "São Paulo"], RJ: [4, 6, "Rio de Janeiro"], PR: [3, 7, "Paraná"], SC: [3, 8, "Santa Catarina"], RS: [3, 9, "Rio Grande do Sul"] };
 const nomeJogo = Object.fromEntries(PORTFOLIO.map((p) => [p[0], p[2]]));
 const cartazes = new Map(); // nome do arquivo -> o que desenhar
@@ -35,7 +52,7 @@ q("#marcas").insertAdjacentHTML("beforeend", VITRINE.map(([m, ...js], i) => `<bu
 q("#lista").innerHTML = PORTFOLIO.map(([id, m, nome, frase, muda], i) => {
   const th = MARCAS[m];
   return `<article class="jogo" style="--c:${th.c};--em:${th.em};--s:${mistura(th.c, th.em === "#ffffff" ? "#000000" : "#ffffff", 0.14)}"><div class="vitrine">${totem(id, m, i % 2 === 1, "(max-width: 680px) 344px, 400px", 'loading="lazy"')}</div><div class="conta"><h3>${nome}</h3><p>${frase}</p><dl><dt>O que muda com a sua marca</dt><dd>${muda}</dd></dl><a data-zap="${nome}" href="#" aria-label="Quero este jogo: ${nome}">Quero este jogo</a></div></article>`;
-}).join("\n") + `<div class="mais"><h3>Tem outra ideia?</h3><p>Conte como o jogo deve funcionar e criamos a partir dela. Também fazemos:</p><ul><li>Bate-toupeira</li><li>Labirinto</li><li>Voo com obstáculos</li><li>Jogo dos 7 erros</li><li>Verdadeiro ou falso</li><li>Ligue os pontos</li><li>Jogo criado do zero</li></ul><a class="btn" data-zap="ideia nova" href="#">Contar minha ideia</a></div>`;
+}).join("\n") + `<div class="mais"><h3>Tem outra ideia?</h3><p>Conte como o jogo deve funcionar e criamos a partir dela. Também fazemos:</p><ul><li>Verdadeiro ou falso</li><li>Ligue os pontos</li><li>Jogo da forca</li><li>Arraste e solte</li><li>Jogo criado do zero</li></ul><a class="btn" data-zap="ideia nova" href="#">Contar minha ideia</a></div>`;
 q("#nomes").innerHTML = [...PORTFOLIO.map((j) => j[2]), "Outra ideia"].map((n, i) => `<button type="button"${i ? "" : ' class="ativo"'}>${n}</button>`).join("");
 q("#jogo-antes").disabled = q("#foto-antes").disabled = q("#menos").disabled = true;
 

@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "gerar:jogos": "node paginas/jogos-para-eventos/gerar.mjs"
+    "gerar:jogos": "node paginas/jogos-para-eventos/gerar.mjs",
+    "gerar:arte": "node paginas/jogos-para-eventos/estudio/renderiza.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -26,6 +27,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "^4",
+    "three": "^0.188.0",
     "typescript": "^5"
   }
 }
