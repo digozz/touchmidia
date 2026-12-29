@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Fonte e resultado da página estática de jogos (scripts de navegador):
+    "public/jogos-lp/**",
+    "paginas/**",
+    "mockups/**",
   ]),
 ]);
 

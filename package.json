@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "gerar:jogos": "node paginas/jogos-para-eventos/gerar.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

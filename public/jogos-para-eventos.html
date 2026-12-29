@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jogos Personalizados para Eventos em Totem Touch | TOUCH MÍDIA</title>
+<meta name="description" content="Jogos para eventos com a sua marca em totens touch de 43&quot;: roleta, quiz, memória e mais. Atendimento em todo o Brasil. R$ 1.290 com o primeiro dia de evento.">
+<link rel="canonical" href="https://touchmidia.com/jogos-para-eventos">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-icon.png" sizes="180x180">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="TOUCH MÍDIA">
+<meta property="og:title" content="Jogos personalizados para eventos em totem touch">
+<meta property="og:description" content="Roleta, quiz, memória, pênalti e outros jogos com a sua marca, em totens de 43&quot;. Eventos em todo o Brasil.">
+<meta property="og:url" content="https://touchmidia.com/jogos-para-eventos">
+<meta property="og:image" content="https://touchmidia.com/jogos-lp/compartilhar.184cf646.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Três totens touch de 43 polegadas com jogos personalizados">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/home/inter-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<style>
+@font-face { font-family: Inter; font-weight: 100 900; font-display: swap; src: url("/home/inter-latin.woff2") format("woff2"); }
+:root { --tinta: #111; --suave: #555; --linha: #e2e2e2; --g: clamp(16px, 4vw, 48px); color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; background: #fff; color: var(--tinta); font: 17px/1.5 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+h1, h2, h3, p, ul, ol, figure, dl, dd, fieldset { margin: 0; padding: 0; border: 0; }
+ul, ol { list-style: none; }
+h1, h2 { font-weight: 900; letter-spacing: -.035em; line-height: 1; text-wrap: balance; }
+h2 { font-size: clamp(36px, 5.4vw, 72px); }
+h3 { font-size: 26px; font-weight: 850; letter-spacing: -.025em; line-height: 1.1; }
+p { text-wrap: pretty; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.faixa { padding: clamp(64px, 9vw, 128px) var(--g); }
+.dentro { max-width: 1280px; margin: 0 auto; }
+.abre { display: grid; gap: 18px; max-width: 820px; margin-bottom: clamp(32px, 4.5vw, 60px); }
+.abre p { font-size: 19px; color: var(--suave); max-width: 60ch; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 28px; border: 0; border-radius: 99px; background: var(--fundo, #111); color: var(--texto, #fff); font-weight: 800; text-align: center; line-height: 1.2; text-decoration: none; cursor: pointer; transition: background-color .7s, color .7s, transform .15s; }
+.btn:hover { transform: translateY(-2px); }
+.btn.vaza { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+
+.topo { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--linha); }
+.topo > div { max-width: calc(1280px + 2 * var(--g)); margin: 0 auto; padding: 10px var(--g); display: flex; align-items: center; gap: 28px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; letter-spacing: .06em; white-space: nowrap; margin-right: auto; }
+.logo span { font-size: 13px; font-weight: 400; letter-spacing: .3em; color: #6b6b6b; }
+.topo nav { display: flex; gap: 26px; font-size: 15px; font-weight: 600; } .topo nav a { text-decoration: none; padding: 10px 0; }
+.topo .btn { min-height: 44px; padding: 0 20px; font-size: 15px; white-space: nowrap; }
+
+/* Totem: foto real do equipamento com o jogo projetado na tela */
+.totem { position: relative; width: 100%; aspect-ratio: 648 / 1152; }
+.totem > img { width: 100%; height: 100%; }
+.corpo { position: absolute; left: 0; top: 0; width: 648px; height: 1152px; transform-origin: 0 0; }
+.corpo canvas { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; } .corpo .tela { width: 540px; height: 960px; }
+
+.hero { --c: #1b3df5; --em: #fff; --a: #ffc81a; --emA: #111; --s: #142cb0; position: relative; background: var(--c); color: var(--em); overflow: hidden; transition: background-color .7s, color .7s; padding: 0 var(--g); }
+.hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 17%; background: var(--s); transition: background-color .7s; }
+.hero .dentro { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 24px; align-items: center; min-height: clamp(620px, calc(100vh - 66px), 860px); }
+.hero h1 { font-size: clamp(42px, 5.1vw, 76px); }
+.fala { display: grid; gap: 22px; padding: 32px 0 124px; }
+.fala > p { font-size: clamp(18px, 1.6vw, 21px); max-width: 34em; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero .btn { padding: 0 24px; }
+.hero .btn:not(.vaza) { --fundo: var(--a); --texto: var(--emA); }
+.valor { font-size: 17px; } .valor b { font-size: 26px; font-weight: 900; letter-spacing: -.02em; }
+.palco { position: relative; align-self: end; height: clamp(620px, calc(100vh - 66px), 840px); }
+.palco .lugar { position: absolute; }
+.palco .lugar::before { content: ""; position: absolute; left: 6%; right: 6%; bottom: 0; height: 7%; border-radius: 50%; background: rgba(0,0,0,.42); filter: blur(12px); }
+.palco .meio { width: calc(clamp(620px, 100vh - 66px, 840px) * .535); max-width: 74%; left: 50%; translate: -50% 0; bottom: 14px; z-index: 2; }
+.palco .esq, .palco .dir { width: 41%; max-width: 300px; bottom: 88px; } .palco .esq { left: -4%; } .palco .dir { right: -4%; }
+.marcas { position: absolute; z-index: 3; left: var(--g); right: var(--g); bottom: 24px; max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 15px; pointer-events: none; }
+.marcas > * { pointer-events: auto; }
+.marcas button { min-height: 44px; padding: 0 16px; border-radius: 99px; border: 2px solid transparent; background: rgba(255,255,255,.18); color: inherit; font-weight: 700; cursor: pointer; }
+.marcas button[aria-pressed=true] { background: #fff; color: #111; }
+.marcas small { font-size: 14px; flex-basis: 100%; }
+
+/* Carrossel: usado nos jogos e nas fotos */
+.trilho { --por-vez: 3; --vao: 16px; position: relative; display: flex; gap: var(--vao); overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; } .trilho::-webkit-scrollbar { display: none; }
+.trilho > * { flex: 0 0 calc((100% - (var(--por-vez) - 1) * var(--vao)) / var(--por-vez)); scroll-snap-align: start; }
+.guia { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 24px; } .guia .setas { margin: 0; }
+.nomes { position: relative; display: flex; flex-wrap: wrap; gap: 8px; } .nomes button { flex: none; min-height: 44px; padding: 0 17px; border: 2px solid #d5d5d5; border-radius: 99px; background: #fff; font-size: 15px; font-weight: 700; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; } .nomes button.ativo { background: #111; border-color: #111; color: #fff; }
+.jogo { --c: #1b3df5; --em: #fff; position: relative; border-radius: 28px; overflow: hidden; background: var(--c); color: var(--em); display: flex; flex-direction: column; }
+.jogo .vitrine { height: clamp(430px, 56vh, 540px); overflow: hidden; display: flex; justify-content: center; align-items: flex-start; padding-top: 26px; }
+.jogo .totem { width: min(400px, 118%); flex: none; }
+.jogo .conta { padding: 24px 26px 26px; display: grid; gap: 10px; grid-template-rows: auto auto 1fr auto; flex: 1; background: var(--s); position: relative; }
+.jogo dl { font-size: 15px; line-height: 1.45; } .jogo dt { font-weight: 800; }
+.jogo a { justify-self: start; align-self: end; font-weight: 800; min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.mais { background: #ffd21f; border-radius: 28px; padding: 34px 28px 28px; display: flex; flex-direction: column; gap: 20px; }
+.mais h3 { font-size: clamp(32px, 3vw, 42px); font-weight: 900; } .mais li { padding: 11px 0; border-top: 2px solid rgba(17,17,17,.16); font-weight: 700; font-size: 18px; } .mais .btn { margin-top: auto; }
+.nota { font-size: 14px; color: #6b6b6b; margin-top: 28px; }
+
+.fotos-topo { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; } .setas { flex: none; display: flex; gap: 10px; margin-bottom: clamp(32px, 4.5vw, 60px); }
+.setas button { width: 56px; height: 56px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: #111; color: #fff; cursor: pointer; transition: opacity .2s; } .setas button:disabled { opacity: .22; cursor: default; }
+.fotos img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 28px; } .fotos figcaption { margin-top: 14px; font-size: 17px; font-weight: 600; line-height: 1.35; }
+.pontos { min-height: 9px; display: flex; justify-content: center; gap: 8px; margin-top: 26px; } .pontos span { width: 9px; height: 9px; border-radius: 99px; background: #cfcfcf; transition: width .2s, background-color .2s; } .pontos .ativo { width: 28px; background: #111; }
+
+.brasil { background: #ffd21f; } .brasil .dentro { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 40px 72px; align-items: center; } .brasil .abre { margin: 0; } .brasil .abre p { color: #111; }
+.resposta { margin-top: 10px; font-size: 24px !important; font-weight: 800; letter-spacing: -.02em; line-height: 1.25; min-height: 2.5em; }
+.mapa { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(5px, .7vw, 9px); max-width: 600px; width: 100%; justify-self: center; }
+.mapa button { aspect-ratio: 1; border: 0; border-radius: 22%; background: #111; color: #fff; font-weight: 800; font-size: clamp(14px, 1.7vw, 22px); cursor: pointer; padding: 0; transition: transform .15s, background-color .2s; } .mapa button:hover { transform: scale(1.06); } .mapa button[aria-pressed=true] { background: #fff; color: #111; } .mapa .casa { box-shadow: inset 0 0 0 4px #ff5b1f; }
+
+.preco .dentro { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 40px 72px; align-items: center; }
+.cifra { font-size: clamp(76px, 13vw, 184px); font-weight: 900; letter-spacing: -.06em; line-height: .86; white-space: nowrap; } .cifra small { font-size: .3em; letter-spacing: -.02em; vertical-align: 1.35em; margin-right: .15em; }
+.extra { margin-top: 26px; font-size: clamp(20px, 2.2vw, 28px); font-weight: 700; letter-spacing: -.02em; line-height: 1.25; }
+.conta-dias { background: #111; color: #fff; border-radius: 28px; padding: clamp(24px, 3vw, 40px); display: grid; gap: 22px; } .passo { display: flex; align-items: center; justify-content: space-between; gap: 16px; } .passo button { width: 58px; height: 58px; border-radius: 50%; border: 0; background: #fff; color: #111; font-size: 30px; font-weight: 700; line-height: 1; cursor: pointer; } .passo button:disabled { opacity: .3; cursor: default; } .passo output { font-size: 34px; font-weight: 900; letter-spacing: -.03em; }
+.conta-dias dl { display: grid; gap: 10px; border-top: 1px solid #444; padding-top: 20px; } .conta-dias dl div { display: flex; justify-content: space-between; gap: 16px; } .conta-dias .soma { font-size: 32px; font-weight: 900; letter-spacing: -.03em; } .conta-dias .btn { --fundo: #ffd21f; --texto: #111; } .conta-dias p { font-size: 15px; color: #cfcfcf; }
+
+.etapas { background: #f1f1f1; } .etapas ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; counter-reset: e; } .etapas li { counter-increment: e; display: grid; gap: 10px; align-content: start; } .etapas li::before { content: counter(e); font-size: 68px; font-weight: 900; letter-spacing: -.05em; line-height: 1; } .etapas li p { color: var(--suave); }
+.duvidas .dentro { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 32px 72px; } .duvidas details { border-top: 1px solid var(--linha); } .duvidas details:last-child { border-bottom: 1px solid var(--linha); } .duvidas summary { padding: 20px 0; font-size: 20px; font-weight: 750; letter-spacing: -.015em; cursor: pointer; } .duvidas details p { padding: 0 0 22px; color: var(--suave); max-width: 62ch; }
+
+.fecho { background: #111; color: #fff; } .fecho .dentro { display: grid; gap: 30px; justify-items: start; } .fecho h2 { font-size: clamp(42px, 7.4vw, 104px); max-width: 11em; } .fecho .btn { --fundo: #ffd21f; --texto: #111; min-height: 64px; font-size: 19px; padding: 0 36px; } .pedido { font-size: 20px; color: #d4d4d4; } .pedido b { color: #fff; }
+footer { background: #111; color: #a3a3a3; font-size: 14px; padding: 0 var(--g) 40px; } footer div { max-width: 1280px; margin: 0 auto; border-top: 1px solid #333; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: space-between; }
+.barra { display: none; }
+
+@media (max-width: 1080px) {
+  .topo nav { display: none; } .etapas ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } .trilho { --por-vez: 2; }
+}
+@media (max-width: 860px) {
+  .hero .dentro, .brasil .dentro, .preco .dentro, .duvidas .dentro { grid-template-columns: minmax(0, 1fr); }
+  .hero h1 { font-size: clamp(36px, 10.4vw, 60px); } .fala { padding: 28px 0 0; gap: 16px; } .hero .valor { display: none; } .hero { padding-bottom: 150px; } .hero::after { height: 260px; } .palco { height: auto; min-height: 0; aspect-ratio: 1 / 1.06; width: 100%; max-width: 560px; margin: 0 auto; } .palco .meio { width: 60%; min-width: 0; bottom: 0; } .palco .esq, .palco .dir { width: 42%; bottom: 13%; } .palco .esq { left: -8%; } .palco .dir { right: -8%; }
+  .barra { display: flex; position: sticky; bottom: 0; z-index: 20; background: #fff; border-top: 1px solid var(--linha); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; line-height: 1.3; } .barra b { font-size: 18px; display: block; } .barra .btn { min-height: 48px; padding: 0 22px; }
+}
+@media (max-width: 680px) {
+  .jogo .vitrine { height: 430px; padding-top: 22px; } .jogo .totem { width: 344px; } .jogo .conta { padding: 22px 24px; }
+  #jogos .dentro { display: flex; flex-direction: column; } .guia { display: contents; } .guia .setas { order: 1; justify-content: center; margin-top: 20px; } #jogos .nota { order: 2; }
+  .nomes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(var(--g) * -1) 16px; padding: 0 var(--g); } .nomes::-webkit-scrollbar { display: none; }
+  .fala > p { font-size: 17px; } .hero .acoes .vaza { min-height: 44px; padding: 0; box-shadow: none; text-decoration: underline; text-underline-offset: 5px; }
+  .logo span { letter-spacing: .2em; font-size: 12px; } .topo .btn { padding: 0 16px; font-size: 14px; } .trilho { --por-vez: 1; } .setas button { width: 48px; height: 48px; } .etapas ol { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://touchmidia.com/jogos-para-eventos#pagina","url":"https://touchmidia.com/jogos-para-eventos","name":"Jogos Personalizados para Eventos em Totem Touch | TOUCH MÍDIA","description":"Jogos para eventos com a sua marca em totens touch de 43\": roleta, quiz, memória e mais. Atendimento em todo o Brasil. R$ 1.290 com o primeiro dia de evento.","inLanguage":"pt-BR","primaryImageOfPage":"https://touchmidia.com/jogos-lp/compartilhar.184cf646.jpg","breadcrumb":{"@id":"https://touchmidia.com/jogos-para-eventos#trilha"},"mainEntity":{"@id":"https://touchmidia.com/jogos-para-eventos#servico"}},{"@type":"BreadcrumbList","@id":"https://touchmidia.com/jogos-para-eventos#trilha","itemListElement":[{"@type":"ListItem","position":1,"name":"TOUCH MÍDIA","item":"https://touchmidia.com/"},{"@type":"ListItem","position":2,"name":"Jogos para eventos","item":"https://touchmidia.com/jogos-para-eventos"}]},{"@type":"Service","@id":"https://touchmidia.com/jogos-para-eventos#servico","name":"Jogos personalizados para eventos","serviceType":"Criação de jogos personalizados para totens touch em eventos","url":"https://touchmidia.com/jogos-para-eventos","image":"https://touchmidia.com/jogos-lp/compartilhar.184cf646.jpg","description":"Jogos para eventos com a sua marca em totens touch de 43\": roleta, quiz, memória e mais. Atendimento em todo o Brasil. R$ 1.290 com o primeiro dia de evento.","areaServed":{"@type":"Country","name":"Brasil"},"provider":{"@type":"LocalBusiness","@id":"https://touchmidia.com/#organization","name":"TOUCH MIDIA","url":"https://touchmidia.com","telephone":"+5585989761076","image":"https://touchmidia.com/home/totem.webp","address":{"@type":"PostalAddress","addressLocality":"Fortaleza","addressRegion":"CE","addressCountry":"BR"}},"offers":{"@type":"Offer","url":"https://touchmidia.com/jogos-para-eventos","priceCurrency":"BRL","price":"1290.00","description":"Jogo personalizado com o primeiro dia de evento. Cada dia adicional custa R$ 390."},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Jogos para eventos","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Roleta de brindes","description":"O visitante toca, a roda gira e o brinde sai na hora. Partida curta, boa para estande com fila."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pênalti","description":"Escolha o canto, chute e tente vencer o goleiro."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Jogo da memória","description":"Seus produtos viram as cartas, e o visitante olha para cada um deles até achar o par."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Corrida","description":"Desvie, colete brindes e passe pelos portais da marca."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chuva de brindes","description":"Pegue o que cai do céu antes que o tempo acabe."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Quiz","description":"Perguntas curtas, com tempo e pontos. Bom para apresentar um produto ou reforçar o conteúdo de um congresso."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Quebra-cabeça","description":"Peça por peça, a imagem da campanha aparece na tela."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Toque rápido","description":"Acerte a luz antes que ela apague. Partidas curtas, ótimas para ranking."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Caça-palavras","description":"As palavras escondidas são as da sua campanha."}}]}},{"@type":"FAQPage","@id":"https://touchmidia.com/jogos-para-eventos#perguntas","mainEntity":[{"@type":"Question","name":"O que dá para personalizar?","acceptedAnswer":{"@type":"Answer","text":"Logo, cores, fundo, textos, imagens de produtos, mascote, perguntas, regras, tempo de partida e lista de brindes."}},{"@type":"Question","name":"Quanto custa um jogo personalizado para evento?","acceptedAnswer":{"@type":"Answer","text":"R$ 1.290 com o primeiro dia de evento. Cada dia adicional custa R$ 390. A locação do totem e o deslocamento são confirmados no orçamento, de acordo com a cidade."}},{"@type":"Question","name":"Vocês atendem fora de Fortaleza?","acceptedAnswer":{"@type":"Answer","text":"Sim. Nossa base fica em Fortaleza e atendemos eventos em todo o Brasil."}},{"@type":"Question","name":"O jogo precisa de internet no local?","acceptedAnswer":{"@type":"Answer","text":"Não. Ele roda no próprio totem, mesmo sem conexão."}},{"@type":"Question","name":"Posso distribuir brindes pelo jogo?","acceptedAnswer":{"@type":"Answer","text":"Sim. Você define os brindes e quem ganha: por acerto, por pontuação ou na roleta."}},{"@type":"Question","name":"Vocês criam um jogo que não está no portfólio?","acceptedAnswer":{"@type":"Answer","text":"Sim. Conte a ideia no WhatsApp e respondemos com o que é possível e o prazo."}}]}]}</script>
+</head><body>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-11102767093');
+</script>
+<script src="/jogos-lp/jogos.13e5e9bb.js" defer=""></script>
+
+
+<header class="topo"><div>
+  <a class="logo" href="/" aria-label="TOUCH MÍDIA, página inicial"><img src="/logo-mark-dark.png" width="41" height="32" alt="">TOUCH <span>MÍDIA</span></a>
+  <nav aria-label="Seções"><a href="#jogos">Jogos</a><a href="#brasil">Onde atendemos</a><a href="#preco">Preço</a></nav>
+  <a class="btn" data-zap="" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento." target="_blank" rel="noopener">Pedir orçamento</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" id="hero" style="--c: #1b3df5; --em: #ffffff; --a: #ffc81a; --emA: #111111; --s: #1733ce;">
+  <div class="dentro">
+    <div class="fala">
+      <h1>Jogos para eventos com a cara da sua marca</h1>
+      <p>Criamos jogos personalizados para totens touch de 43 polegadas: seu logo, suas cores, seus produtos e seus brindes na tela. Atendemos eventos em todo o Brasil.</p>
+      <div class="acoes"><a class="btn" data-zap="" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a><a class="btn vaza" href="#jogos">Ver os jogos</a></div>
+      <p class="valor"><b>R$ 1.290</b> e R$ 390 por dia adicional de evento</p>
+    </div>
+    <div class="palco">
+      <div class="lugar esq"><div class="totem" data-jogo="memoria" data-marca="solara" data-espelhado=""><img src="/jogos-lp/memoria-solara-e-648.7d644892.webp" srcset="/jogos-lp/memoria-solara-e-320.83073772.webp 320w, /jogos-lp/memoria-solara-e-480.5761d883.webp 480w, /jogos-lp/memoria-solara-e-648.7d644892.webp 648w" sizes="(max-width: 860px) min(42vw, 235px), 300px" width="648" height="1152" alt="Totem touch de 43 polegadas com jogo da memória personalizado com a marca de exemplo Solara" decoding="async"></div></div><div class="lugar dir"><div class="totem" data-jogo="penalti" data-marca="solara"><img src="/jogos-lp/penalti-solara-648.da81e469.webp" srcset="/jogos-lp/penalti-solara-320.dd51dbd0.webp 320w, /jogos-lp/penalti-solara-480.a8efd372.webp 480w, /jogos-lp/penalti-solara-648.da81e469.webp 648w" sizes="(max-width: 860px) min(42vw, 235px), 300px" width="648" height="1152" alt="Totem touch de 43 polegadas com pênalti personalizado com a marca de exemplo Solara" decoding="async"></div></div><div class="lugar meio"><div class="totem" data-jogo="roleta" data-marca="solara"><img src="/jogos-lp/roleta-solara-648.9e10edc4.webp" srcset="/jogos-lp/roleta-solara-320.0008a462.webp 320w, /jogos-lp/roleta-solara-480.4e465546.webp 480w, /jogos-lp/roleta-solara-648.9e10edc4.webp 648w" sizes="(max-width: 860px) min(60vw, 336px), 450px" width="648" height="1152" alt="Totem touch de 43 polegadas com roleta de brindes personalizado com a marca de exemplo Solara" decoding="async" fetchpriority="high"></div></div>
+    </div>
+  </div>
+  <div class="marcas" id="marcas" role="group" aria-label="Trocar a marca de exemplo"><small>Veja com outra marca:</small><button type="button" aria-pressed="true" data-marca="solara" data-jogos="roleta,memoria,penalti" data-cores="{&quot;c&quot;:&quot;#1b3df5&quot;,&quot;em&quot;:&quot;#ffffff&quot;,&quot;a&quot;:&quot;#ffc81a&quot;,&quot;emA&quot;:&quot;#111111&quot;,&quot;s&quot;:&quot;#1733ce&quot;}">Solara</button><button type="button" aria-pressed="false" data-marca="popfruta" data-jogos="chuva,quiz,quebra" data-cores="{&quot;c&quot;:&quot;#ff5b1f&quot;,&quot;em&quot;:&quot;#111111&quot;,&quot;a&quot;:&quot;#ffe45c&quot;,&quot;emA&quot;:&quot;#111111&quot;,&quot;s&quot;:&quot;#d64c1a&quot;}">Popfruta</button><button type="button" aria-pressed="false" data-marca="nuvie" data-jogos="memoria,palavras,roleta" data-cores="{&quot;c&quot;:&quot;#f9b9d4&quot;,&quot;em&quot;:&quot;#111111&quot;,&quot;a&quot;:&quot;#d6156c&quot;,&quot;emA&quot;:&quot;#ffffff&quot;,&quot;s&quot;:&quot;#d19bb2&quot;}">Nuvie</button><button type="button" aria-pressed="false" data-marca="verdejo" data-jogos="corrida,chuva,quiz" data-cores="{&quot;c&quot;:&quot;#0a6b3d&quot;,&quot;em&quot;:&quot;#ffffff&quot;,&quot;a&quot;:&quot;#f4e04d&quot;,&quot;emA&quot;:&quot;#111111&quot;,&quot;s&quot;:&quot;#085a33&quot;}">Verdejo</button><button type="button" id="pausa">Pausar</button></div>
+</section>
+
+<section class="faixa" id="jogos">
+  <div class="dentro">
+    <div class="abre"><h2>Escolha o jogo. A gente veste com a sua marca.</h2><p>Jogos interativos para feiras, congressos, convenções e ativações de marca. Cada exemplo roda no totem com uma identidade visual completa.</p></div>
+    <div class="guia"><div class="nomes" id="nomes" role="group" aria-label="Ir para um jogo"><button type="button" class="ativo">Roleta de brindes</button><button type="button">Pênalti</button><button type="button">Jogo da memória</button><button type="button">Corrida</button><button type="button">Chuva de brindes</button><button type="button">Quiz</button><button type="button">Quebra-cabeça</button><button type="button">Toque rápido</button><button type="button">Caça-palavras</button><button type="button">Outra ideia</button></div><div class="setas"><button type="button" id="jogo-antes" aria-label="Jogo anterior" disabled=""><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" id="jogo-depois" aria-label="Próximo jogo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button></div></div>
+    <div class="trilho" id="lista" role="region" aria-label="Portfólio de jogos" tabindex="0"><article class="jogo" style="--c:#1b3df5;--em:#ffffff;--s:#1734d3"><div class="vitrine"><div class="totem" data-jogo="roleta" data-marca="solara"><img src="/jogos-lp/roleta-solara-648.9e10edc4.webp" srcset="/jogos-lp/roleta-solara-320.0008a462.webp 320w, /jogos-lp/roleta-solara-480.4e465546.webp 480w, /jogos-lp/roleta-solara-648.9e10edc4.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com roleta de brindes personalizado com a marca de exemplo Solara" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Roleta de brindes</h3><p>O visitante toca, a roda gira e o brinde sai na hora. Partida curta, boa para estande com fila.</p><dl><dt>O que muda com a sua marca</dt><dd>Brindes, fatias, cores, textos e chance de cada item.</dd></dl><a data-zap="Roleta de brindes" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20Roleta%20de%20brindes." aria-label="Quero este jogo: Roleta de brindes" target="_blank" rel="noopener">Quero este jogo</a></div></article>
+<article class="jogo" style="--c:#d7192a;--em:#ffffff;--s:#b91624"><div class="vitrine"><div class="totem" data-jogo="penalti" data-marca="arena" data-espelhado=""><img src="/jogos-lp/penalti-arena-e-648.d2a11e04.webp" srcset="/jogos-lp/penalti-arena-e-320.c6e263ea.webp 320w, /jogos-lp/penalti-arena-e-480.73207f90.webp 480w, /jogos-lp/penalti-arena-e-648.d2a11e04.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com pênalti personalizado com a marca de exemplo Arena 10" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Pênalti</h3><p>Escolha o canto, chute e tente vencer o goleiro.</p><dl><dt>O que muda com a sua marca</dt><dd>Uniforme, placas do estádio, bola e número de cobranças.</dd></dl><a data-zap="Pênalti" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20P%C3%AAnalti." aria-label="Quero este jogo: Pênalti" target="_blank" rel="noopener">Quero este jogo</a></div></article>
+<article class="jogo" style="--c:#7a2e1d;--em:#ffffff;--s:#692819"><div class="vitrine"><div class="totem" data-jogo="memoria" data-marca="grao"><img src="/jogos-lp/memoria-grao-648.4c013d1a.webp" srcset="/jogos-lp/memoria-grao-320.6d8bcc86.webp 320w, /jogos-lp/memoria-grao-480.c9fbbb9d.webp 480w, /jogos-lp/memoria-grao-648.4c013d1a.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com jogo da memória personalizado com a marca de exemplo Grão Norte" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Jogo da memória</h3><p>Seus produtos viram as cartas, e o visitante olha para cada um deles até achar o par.</p><dl><dt>O que muda com a sua marca</dt><dd>Fotos das cartas, verso, quantidade de pares e tempo.</dd></dl><a data-zap="Jogo da memória" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20Jogo%20da%20mem%C3%B3ria." aria-label="Quero este jogo: Jogo da memória" target="_blank" rel="noopener">Quero este jogo</a></div></article>
+<article class="jogo" style="--c:#16213e;--em:#ffffff;--s:#131c35"><div class="vitrine"><div class="totem" data-jogo="corrida" data-marca="ligeiro" data-espelhado=""><img src="/jogos-lp/corrida-ligeiro-e-648.83a313fb.webp" srcset="/jogos-lp/corrida-ligeiro-e-320.64aa67fd.webp 320w, /jogos-lp/corrida-ligeiro-e-480.c04f0418.webp 480w, /jogos-lp/corrida-ligeiro-e-648.83a313fb.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com corrida personalizado com a marca de exemplo Ligeiro" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Corrida</h3><p>Desvie, colete brindes e passe pelos portais da marca.</p><dl><dt>O que muda com a sua marca</dt><dd>Veículo, cenário, itens coletados e portais.</dd></dl><a data-zap="Corrida" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20Corrida." aria-label="Quero este jogo: Corrida" target="_blank" rel="noopener">Quero este jogo</a></div></article>
+<article class="jogo" style="--c:#ff5b1f;--em:#111111;--s:#ff723e"><div class="vitrine"><div class="totem" data-jogo="chuva" data-marca="popfruta"><img src="/jogos-lp/chuva-popfruta-648.0572102c.webp" srcset="/jogos-lp/chuva-popfruta-320.484fa6c9.webp 320w, /jogos-lp/chuva-popfruta-480.ae9bbe84.webp 480w, /jogos-lp/chuva-popfruta-648.0572102c.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com chuva de brindes personalizado com a marca de exemplo Popfruta" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Chuva de brindes</h3><p>Pegue o que cai do céu antes que o tempo acabe.</p><dl><dt>O que muda com a sua marca</dt><dd>Produtos que caem, sacola, cenário e pontuação.</dd></dl><a data-zap="Chuva de brindes" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20Chuva%20de%20brindes." aria-label="Quero este jogo: Chuva de brindes" target="_blank" rel="noopener">Quero este jogo</a></div></article>
+<article class="jogo" style="--c:#f9b9d4;--em:#111111;--s:#fac3da"><div class="vitrine"><div class="totem" data-jogo="quiz" data-marca="nuvie" data-espelhado=""><img src="/jogos-lp/quiz-nuvie-e-648.7d102ed3.webp" srcset="/jogos-lp/quiz-nuvie-e-320.869c7d7b.webp 320w, /jogos-lp/quiz-nuvie-e-480.0824b3fb.webp 480w, /jogos-lp/quiz-nuvie-e-648.7d102ed3.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com quiz personalizado com a marca de exemplo Nuvie" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Quiz</h3><p>Perguntas curtas, com tempo e pontos. Bom para apresentar um produto ou reforçar o conteúdo de um congresso.</p><dl><dt>O que muda com a sua marca</dt><dd>Perguntas, respostas, imagens, tempo e resultado final.</dd></dl><a data-zap="Quiz" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20Quiz." aria-label="Quero este jogo: Quiz" target="_blank" rel="noopener">Quero este jogo</a></div></article>
+<article class="jogo" style="--c:#0791b0;--em:#111111;--s:#2aa0bb"><div class="vitrine"><div class="totem" data-jogo="quebra" data-marca="mare"><img src="/jogos-lp/quebra-mare-648.41ac1375.webp" srcset="/jogos-lp/quebra-mare-320.a4d6b33c.webp 320w, /jogos-lp/quebra-mare-480.b77fb559.webp 480w, /jogos-lp/quebra-mare-648.41ac1375.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com quebra-cabeça personalizado com a marca de exemplo Maré Alta" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Quebra-cabeça</h3><p>Peça por peça, a imagem da campanha aparece na tela.</p><dl><dt>O que muda com a sua marca</dt><dd>Imagem, número de peças e tempo.</dd></dl><a data-zap="Quebra-cabeça" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20Quebra-cabe%C3%A7a." aria-label="Quero este jogo: Quebra-cabeça" target="_blank" rel="noopener">Quero este jogo</a></div></article>
+<article class="jogo" style="--c:#5a22d6;--em:#ffffff;--s:#4d1db8"><div class="vitrine"><div class="totem" data-jogo="reflexo" data-marca="kombo" data-espelhado=""><img src="/jogos-lp/reflexo-kombo-e-648.f5541168.webp" srcset="/jogos-lp/reflexo-kombo-e-320.037f4dad.webp 320w, /jogos-lp/reflexo-kombo-e-480.9f1b1279.webp 480w, /jogos-lp/reflexo-kombo-e-648.f5541168.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com toque rápido personalizado com a marca de exemplo Kombo" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Toque rápido</h3><p>Acerte a luz antes que ela apague. Partidas curtas, ótimas para ranking.</p><dl><dt>O que muda com a sua marca</dt><dd>Ícones, velocidade, duração e ranking.</dd></dl><a data-zap="Toque rápido" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20Toque%20r%C3%A1pido." aria-label="Quero este jogo: Toque rápido" target="_blank" rel="noopener">Quero este jogo</a></div></article>
+<article class="jogo" style="--c:#0a6b3d;--em:#ffffff;--s:#095c34"><div class="vitrine"><div class="totem" data-jogo="palavras" data-marca="verdejo"><img src="/jogos-lp/palavras-verdejo-648.7e2532e2.webp" srcset="/jogos-lp/palavras-verdejo-320.8fb5fa0a.webp 320w, /jogos-lp/palavras-verdejo-480.c51c2a8d.webp 480w, /jogos-lp/palavras-verdejo-648.7e2532e2.webp 648w" sizes="(max-width: 680px) 344px, 400px" width="648" height="1152" alt="Totem touch de 43 polegadas com caça-palavras personalizado com a marca de exemplo Verdejo" decoding="async" loading="lazy"></div></div><div class="conta"><h3>Caça-palavras</h3><p>As palavras escondidas são as da sua campanha.</p><dl><dt>O que muda com a sua marca</dt><dd>Palavras, tamanho da grade e tempo.</dd></dl><a data-zap="Caça-palavras" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20Ca%C3%A7a-palavras." aria-label="Quero este jogo: Caça-palavras" target="_blank" rel="noopener">Quero este jogo</a></div></article><div class="mais"><h3>Tem outra ideia?</h3><p>Conte como o jogo deve funcionar e criamos a partir dela. Também fazemos:</p><ul><li>Bate-toupeira</li><li>Labirinto</li><li>Voo com obstáculos</li><li>Jogo dos 7 erros</li><li>Verdadeiro ou falso</li><li>Ligue os pontos</li><li>Jogo criado do zero</li></ul><a class="btn" data-zap="ideia nova" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento.%20Jogo%3A%20ideia%20nova." target="_blank" rel="noopener">Contar minha ideia</a></div></div>
+    <p class="nota">Demonstrações ilustrativas. As marcas mostradas nos jogos são fictícias.</p>
+  </div>
+</section>
+
+<section class="faixa">
+  <div class="dentro">
+    <div class="fotos-topo"><div class="abre"><h2>Nossos totens em eventos reais</h2></div><div class="setas"><button type="button" id="foto-antes" aria-label="Foto anterior" disabled=""><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" id="foto-depois" aria-label="Próxima foto"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button></div></div>
+    <div class="trilho fotos" id="fotos" role="region" aria-label="Fotos dos totens em eventos" tabindex="0">
+      <figure><img src="/home/evento-4.webp" width="436" height="582" loading="lazy" alt="Totem com jogo da memória da Libercard em um evento"><figcaption>Jogo da memória com os cartões da Libercard</figcaption></figure>
+      <figure><img src="/jogos-lp/evento-5.83e706ef.webp" width="600" height="800" loading="lazy" alt="Totem com roleta de prêmios personalizada"><figcaption>Roleta de prêmios personalizada</figcaption></figure>
+      <figure><img src="/home/evento-3.webp" width="436" height="582" loading="lazy" alt="Totem com jogo da memória do Sicredi em um estande"><figcaption>Jogo da memória no estande do Sicredi</figcaption></figure>
+      <figure><img src="/home/evento-2.webp" width="436" height="582" loading="lazy" alt="Totem do ClipEscola com painel frontal personalizado"><figcaption>Tela e painel frontal com a marca ClipEscola</figcaption></figure>
+      <figure><img src="/home/evento-1.webp" width="436" height="582" loading="lazy" alt="Totem da Fundação Itaú Escola com painel frontal personalizado"><figcaption>Tela e painel frontal da Fundação Itaú Escola</figcaption></figure>
+      <figure><img src="/jogos-lp/evento-6.74cf35f1.webp" width="600" height="800" loading="lazy" alt="Totem exibindo um trabalho científico em um congresso"><figcaption>Trabalhos científicos no Encontro Internacional de Saúde Digital</figcaption></figure>
+    </div>
+    <div class="pontos" id="pontos" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="faixa brasil" id="brasil">
+  <div class="dentro">
+    <div class="abre"><h2>Seu evento pode ser em qualquer estado</h2><p>Atendemos feiras, congressos, convenções, lançamentos e ativações nas 27 unidades da federação. Nossa base fica em Fortaleza.</p><p class="resposta" id="resposta" aria-live="polite">Toque no estado do seu evento.</p></div>
+    <div class="mapa" id="mapa" role="group" aria-label="Estados do Brasil"><button type="button" aria-pressed="false" aria-label="RR, Roraima" data-uf="Roraima" style="grid-area:1/2">RR</button><button type="button" aria-pressed="false" aria-label="AP, Amapá" data-uf="Amapá" style="grid-area:1/4">AP</button><button type="button" aria-pressed="false" aria-label="AM, Amazonas" data-uf="Amazonas" style="grid-area:2/2">AM</button><button type="button" aria-pressed="false" aria-label="PA, Pará" data-uf="Pará" style="grid-area:2/3">PA</button><button type="button" aria-pressed="false" aria-label="MA, Maranhão" data-uf="Maranhão" style="grid-area:2/4">MA</button><button type="button" aria-pressed="false" aria-label="CE, Ceará" data-uf="Ceará" class="casa" style="grid-area:2/5">CE</button><button type="button" aria-pressed="false" aria-label="RN, Rio Grande do Norte" data-uf="Rio Grande do Norte" style="grid-area:2/6">RN</button><button type="button" aria-pressed="false" aria-label="AC, Acre" data-uf="Acre" style="grid-area:3/1">AC</button><button type="button" aria-pressed="false" aria-label="RO, Rondônia" data-uf="Rondônia" style="grid-area:3/2">RO</button><button type="button" aria-pressed="false" aria-label="TO, Tocantins" data-uf="Tocantins" style="grid-area:3/3">TO</button><button type="button" aria-pressed="false" aria-label="PI, Piauí" data-uf="Piauí" style="grid-area:3/4">PI</button><button type="button" aria-pressed="false" aria-label="PE, Pernambuco" data-uf="Pernambuco" style="grid-area:3/5">PE</button><button type="button" aria-pressed="false" aria-label="PB, Paraíba" data-uf="Paraíba" style="grid-area:3/6">PB</button><button type="button" aria-pressed="false" aria-label="MT, Mato Grosso" data-uf="Mato Grosso" style="grid-area:4/2">MT</button><button type="button" aria-pressed="false" aria-label="GO, Goiás" data-uf="Goiás" style="grid-area:4/3">GO</button><button type="button" aria-pressed="false" aria-label="BA, Bahia" data-uf="Bahia" style="grid-area:4/4">BA</button><button type="button" aria-pressed="false" aria-label="SE, Sergipe" data-uf="Sergipe" style="grid-area:4/5">SE</button><button type="button" aria-pressed="false" aria-label="AL, Alagoas" data-uf="Alagoas" style="grid-area:4/6">AL</button><button type="button" aria-pressed="false" aria-label="MS, Mato Grosso do Sul" data-uf="Mato Grosso do Sul" style="grid-area:5/2">MS</button><button type="button" aria-pressed="false" aria-label="DF, Distrito Federal" data-uf="Distrito Federal" style="grid-area:5/3">DF</button><button type="button" aria-pressed="false" aria-label="MG, Minas Gerais" data-uf="Minas Gerais" style="grid-area:5/4">MG</button><button type="button" aria-pressed="false" aria-label="ES, Espírito Santo" data-uf="Espírito Santo" style="grid-area:5/5">ES</button><button type="button" aria-pressed="false" aria-label="SP, São Paulo" data-uf="São Paulo" style="grid-area:6/3">SP</button><button type="button" aria-pressed="false" aria-label="RJ, Rio de Janeiro" data-uf="Rio de Janeiro" style="grid-area:6/4">RJ</button><button type="button" aria-pressed="false" aria-label="PR, Paraná" data-uf="Paraná" style="grid-area:7/3">PR</button><button type="button" aria-pressed="false" aria-label="SC, Santa Catarina" data-uf="Santa Catarina" style="grid-area:8/3">SC</button><button type="button" aria-pressed="false" aria-label="RS, Rio Grande do Sul" data-uf="Rio Grande do Sul" style="grid-area:9/3">RS</button></div>
+  </div>
+</section>
+
+<section class="faixa preco" id="preco">
+  <div class="dentro">
+    <div><h2 style="margin-bottom:36px">Preço de um jogo personalizado</h2><p class="cifra"><small>R$</small>1.290</p><p class="extra">Inclui o primeiro dia de evento.<br>Cada dia adicional custa R$ 390.</p></div>
+    <div class="conta-dias">
+      <div class="passo"><button type="button" id="menos" aria-label="Menos um dia" disabled="">−</button><output id="dias" aria-live="polite">1 dia</output><button type="button" id="soma" aria-label="Mais um dia">+</button></div>
+      <dl><div><dt>Jogo e primeiro dia</dt><dd>R$ 1.290</dd></div><div><dt id="rot-extra">Dias adicionais</dt><dd id="val-extra">R$ 0</dd></div><div class="soma"><dt>Total</dt><dd id="total">R$ 1.290</dd></div></dl>
+      <a class="btn" data-zap="" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento." target="_blank" rel="noopener">Pedir com esse prazo</a>
+      <p>Locação do totem e deslocamento são confirmados no orçamento, de acordo com a cidade.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faixa etapas"><div class="dentro">
+  <div class="abre"><h2>Da ideia ao evento</h2></div>
+  <ol><li><h3>Você escolhe o jogo</h3><p>Do portfólio ou de uma ideia sua, pensando no público e no espaço.</p></li><li><h3>Envia a sua marca</h3><p>Logo, cores, fotos de produtos, perguntas do quiz e lista de brindes.</p></li><li><h3>Aprova antes</h3><p>Você recebe o jogo para testar e pede os ajustes.</p></li><li><h3>Roda no evento</h3><p>O jogo chega pronto no totem de 43 polegadas.</p></li></ol>
+</div></section>
+
+<section class="faixa duvidas"><div class="dentro">
+  <h2>Perguntas frequentes</h2>
+  <div>
+    <details open=""><summary>O que dá para personalizar?</summary><p>Logo, cores, fundo, textos, imagens de produtos, mascote, perguntas, regras, tempo de partida e lista de brindes.</p></details>
+    <details><summary>Quanto custa um jogo personalizado para evento?</summary><p>R$ 1.290 com o primeiro dia de evento. Cada dia adicional custa R$ 390. A locação do totem e o deslocamento são confirmados no orçamento, de acordo com a cidade.</p></details>
+    <details><summary>Vocês atendem fora de Fortaleza?</summary><p>Sim. Nossa base fica em Fortaleza e atendemos eventos em todo o Brasil.</p></details>
+    <details><summary>O jogo precisa de internet no local?</summary><p>Não. Ele roda no próprio totem, mesmo sem conexão.</p></details>
+    <details><summary>Posso distribuir brindes pelo jogo?</summary><p>Sim. Você define os brindes e quem ganha: por acerto, por pontuação ou na roleta.</p></details>
+    <details><summary>Vocês criam um jogo que não está no portfólio?</summary><p>Sim. Conte a ideia no WhatsApp e respondemos com o que é possível e o prazo.</p></details>
+  </div>
+</div></section>
+
+<section class="faixa fecho"><div class="dentro"><h2>Vamos criar o jogo do seu evento?</h2><p class="pedido" id="pedido">Conte qual jogo você quer, a cidade e quantos dias dura o evento.</p><a class="btn" data-zap="" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+</main>
+<footer><div><span>Peek Print Serviços de Fotografia e Impressão Ltda · CNPJ 42.662.663/0001-11 · Fortaleza/CE</span><a href="mailto:contato@touchmidia.com">contato@touchmidia.com</a><span><a href="/politica-de-privacidade">Privacidade</a> · <a href="/termos-de-uso">Termos de uso</a></span></div></footer>
+<div class="barra"><span><b>R$ 1.290</b>+ R$ 390 por dia adicional</span><a class="btn" data-zap="" href="https://wa.me/5585989761076?text=Ol%C3%A1!%20Quero%20um%20jogo%20personalizado%20para%20o%20meu%20evento." target="_blank" rel="noopener">WhatsApp</a></div>
+
+
+
+</body></html>
